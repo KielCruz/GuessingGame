@@ -1,0 +1,10 @@
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\bin\Debug\Word_GuessingGame.exe.config
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\bin\Debug\Word_GuessingGame.exe
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\bin\Debug\Word_GuessingGame.pdb
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\obj\Debug\Word_GuessingGame.csproj.AssemblyReference.cache
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\obj\Debug\Word_GuessingGame.Form1.resources
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\obj\Debug\Word_GuessingGame.Properties.Resources.resources
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\obj\Debug\Word_GuessingGame.csproj.GenerateResource.cache
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\obj\Debug\Word_GuessingGame.csproj.CoreCompileInputs.cache
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\obj\Debug\Word_GuessingGame.exe
+C:\Users\aspac\source\repos\Word_GuessingGame\Word_GuessingGame\obj\Debug\Word_GuessingGame.pdb
